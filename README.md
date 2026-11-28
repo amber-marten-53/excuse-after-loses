@@ -5,8 +5,8 @@ A zero-dependency TypeScript entry for the make.fun competition. The program wri
 Competition: https://make.fun/competitions/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d
 
 [![Competition](https://make.fun/badge/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d.svg)](https://make.fun/competitions/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d)
-[![Rank](https://make.fun/badge/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d/amber-marten-53/excuse-after-loses-2/rank.svg)](https://make.fun/competitions/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d)
-[![Reward](https://make.fun/badge/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d/amber-marten-53/excuse-after-loses-2/reward.svg)](https://make.fun/competitions/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d)
+[![Rank](https://make.fun/badge/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d/amber-marten-53/excuse-after-loses/rank.svg)](https://make.fun/competitions/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d)
+[![Reward](https://make.fun/badge/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d/amber-marten-53/excuse-after-loses/reward.svg)](https://make.fun/competitions/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d)
 
 ## Run
 
