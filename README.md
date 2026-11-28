@@ -24,6 +24,16 @@ MAKEFUN_OUTPUT_DIR=/tmp/excuse2-out node --experimental-strip-types main.ts
 
 The program creates the destination directory recursively and overwrites `entry.txt` with the same text on every run.
 
+## Verification
+
+The approved text contains exactly 186 characters, excluding the final LF. The UTF-8 output file is 187 bytes. Two consecutive runs produced the same SHA-256:
+
+```text
+303ec10a69a44a6277b251eb09de6c60c36d19900722f006e2c7dff55a5b731e
+```
+
+Check a local run with `sha256sum /tmp/excuse2-out/entry.txt`.
+
 ## Entry
 
 > Status report: the judge was a toaster with a grudge, the rubric feared my entry, and victory was reassigned for our own protection. Also, I submitted it to the wrong competition. Twice.
